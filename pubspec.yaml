@@ -4,7 +4,7 @@ publish_to: 'none'
 version: 1.0.0+1
 
 environment:
-  sdk: ^3.9.0
+  sdk: ^3.3.0
 
 dependencies:
   flutter:
@@ -13,7 +13,7 @@ dependencies:
   dart_openai: ^6.1.1
   flutter_bloc: ^8.1.6
   get_it: ^8.0.3
-  shared_preferences: ^2.5.5
+  shared_preferences: ^2.3.0
   flutter_secure_storage: ^9.0.0
   flutter_local_notifications: ^17.1.2
   workmanager: ^0.5.2
